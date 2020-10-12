@@ -1,4 +1,4 @@
-# Project Director
+## Project Director
 ### [Dr. Elizabeth Hopwood](https://github.com/lizziehop)
 
 ## Fall 2020 DIGH 500 Practicum (Founding Project Team)
