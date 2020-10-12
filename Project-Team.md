@@ -3,16 +3,23 @@
 
 ## Fall 2020 DIGH 500 Practicum (Founding Project Team)
 
-### Andrew French
+* Andrew French
+TEI Encoder and Design
 
-### Anna Kroon
+* Anna Kroon
+TEI Lead
 
-### Eliora Horst
+* Eliora Horst
+Designer and TEI Encoder
 
-### Prakruti Maniar
+* Prakruti Maniar
+Project Manager
 
-### Regina Hong
+* Regina Hong
+Grant Writer and TEI Encoder
 
-### Scarlett Andes
+* Scarlett Andes
+Researcher
 
-### Ve'Amber Miller
+* Ve'Amber Miller
+Researcher and TEI Encoder
