@@ -15,4 +15,4 @@
 
 * **[Scarlett Andes](https://github.com/sandes28):** _Researcher_
 
-* **[Ve'Amber Miller](https://github.com/veamber28)** _Researcher and TEI Encoder_
+* **[Ve'Amber Miller]:(https://github.com/veamber28)** _Researcher and TEI Encoder_
