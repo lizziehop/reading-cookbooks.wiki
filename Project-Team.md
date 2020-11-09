@@ -4,16 +4,16 @@
 ## Fall 2020 DIGH 500 Practicum (Founding Project Team)
 
 * **Andrew French:** (af)
-_TEI Encoder and Design_
+*_TEI Encoder and Design_
 
 * **[Anna Kroon](https://github.com/noorka):** (amk) 
-_TEI Lead_
+*_TEI Lead_
 
 * **Eliora Horst:** (ebh) 
-_Designer and TEI Encoder_
+> _Designer and TEI Encoder_
 
 * **[Prakruti Maniar](https://github.com/PrakrutiM)**: (ppm) 
-_Project Manager_
+> _Project Manager_
 
 * **Regina Hong:** (rh)
 _Grant Writer and TEI Encoder_
