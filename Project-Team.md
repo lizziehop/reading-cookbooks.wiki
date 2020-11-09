@@ -21,5 +21,5 @@
 * **[Scarlett Andes](https://github.com/sandes28):** (sa) 
 > _Researcher_
 
-* **[Ve'Amber Miller]:(https://github.com/veamber28)** (vdm) 
+* **[Ve'Amber Miller](https://github.com/veamber28)**: (vdm) 
 > _Researcher and TEI Encoder_
