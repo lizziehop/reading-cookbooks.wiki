@@ -19,7 +19,7 @@
 > _Grant Writer and TEI Encoder_
 
 * **[Scarlett Andes](https://github.com/sandes28):** (sa) 
-_Researcher_
+> _Researcher_
 
 * **[Ve'Amber Miller]:(https://github.com/veamber28)** (vdm) 
-_Researcher and TEI Encoder_
+> _Researcher and TEI Encoder_
